@@ -48,6 +48,9 @@ h3 { font-size: 20px; margin: 12px 0 6px; }
 .btn.ghost { background: transparent; color: var(--accent); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
+.season { background: var(--card); border: 2px solid var(--accent); border-radius: 16px; padding: 14px 18px; margin: 22px auto 0; display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.season p { margin: 0; }
+
 .hero { background: var(--soft); padding: 40px 0; }
 .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: center; }
 .hero img { width: 100%; max-width: 360px; justify-self: center; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
