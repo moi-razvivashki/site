@@ -50,6 +50,12 @@ h3 { font-size: 20px; margin: 12px 0 6px; }
 
 .season { background: var(--card); border: 2px solid var(--accent); border-radius: 16px; padding: 14px 18px; margin: 22px auto 0; display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .season p { margin: 0; }
+.school-feature { background: #fff8e6; border: 2px solid #e0a100; border-radius: 18px; padding: 22px; margin: 28px auto 0; display: grid; grid-template-columns: 180px 1fr; gap: 22px; align-items: center; }
+.school-feature img { border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.school-feature h2 { margin: 4px 0 10px; }
+.school-feature p { margin: 0 0 10px; }
+.school-feature .price { margin: 8px 0 12px; }
+.chips a.chip-school { background: #fff4d6; border-color: #e0a100; font-weight: 700; }
 
 .hero { background: var(--soft); padding: 40px 0; }
 .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: center; }
@@ -146,7 +152,8 @@ h3 { font-size: 20px; margin: 12px 0 6px; }
 .lb-next { right: 14px; top: 50%; }
 
 @media (max-width: 860px) {
-  .hero-grid, .free-main, .product .buy-grid { grid-template-columns: 1fr; }
+  .hero-grid, .free-main, .product .buy-grid, .school-feature { grid-template-columns: 1fr; }
+  .school-feature img { max-width: 180px; }
   .cards { grid-template-columns: 1fr; }
   .thumbs, .free-grid { grid-template-columns: repeat(2, 1fr); }
   .pages-grid { grid-template-columns: repeat(3, 1fr); }
