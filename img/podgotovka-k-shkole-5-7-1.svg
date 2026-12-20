@@ -1,0 +1,51 @@
+<svg viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm"><style>
+  text { font-family: "Segoe UI", "Arial", sans-serif; fill: #222; }
+  .title { font-size: 9px; font-weight: 700; }
+  .task { font-size: 4.6px; fill: #555; }
+  .cover1 { font-size: 15px; font-weight: 700; fill: #C94B4B; }
+  .h3 { font-size: 5.4px; font-weight: 700; }
+  .body { font-size: 4.6px; }
+  .small { font-size: 3.6px; fill: #555; }
+  .foot { font-size: 3px; fill: #999; }
+  .digit { font-size: 9px; font-weight: 700; }
+  .dotnum { font-size: 5.6px; font-weight: 700; }
+  .cbn { font-size: 6px; font-weight: 700; }
+  .dict { font-size: 7px; font-weight: 700; }
+  .trace { font-size: 26px; font-weight: 700; fill: #eeeeee; stroke: #8a8a8a; stroke-width: 0.5; stroke-dasharray: 1.2 1; }
+  .traceword { font-size: 17px; font-weight: 700; fill: #eeeeee; stroke: #8a8a8a; stroke-width: 0.4; stroke-dasharray: 1 0.8; }
+  .word { font-size: 8px; font-weight: 700; letter-spacing: 0.6px; }</style><rect width="210" height="297" fill="#fff"/>
+    
+    
+    <rect x="8" y="8" width="194" height="281" rx="8" fill="none" stroke="#E46F6F" stroke-width="1.2"/>
+    <text x="105" y="34" text-anchor="middle" class="cover1">Подготовка</text>
+    <text x="105" y="52" text-anchor="middle" class="cover1">к школе</text>
+    <text x="105" y="64" text-anchor="middle" class="task">для детей 5–7 лет</text>
+    
+    
+    <rect x="40" y="128" width="24" height="24" rx="3" fill="#E46F6F" stroke="#222" stroke-width="0.8"/><text x="52" y="145" text-anchor="middle" class="cover1" style="font-size:15px;fill:#fff">1</text><rect x="68" y="128" width="24" height="24" rx="3" fill="#7EB3E3" stroke="#222" stroke-width="0.8"/><text x="80" y="145" text-anchor="middle" class="cover1" style="font-size:15px;fill:#fff">2</text><rect x="96" y="128" width="24" height="24" rx="3" fill="#6DB37C" stroke="#222" stroke-width="0.8"/><text x="108" y="145" text-anchor="middle" class="cover1" style="font-size:15px;fill:#fff">3</text><rect x="40" y="156" width="24" height="24" rx="3" fill="#F5C84C" stroke="#222" stroke-width="0.8"/><text x="52" y="173" text-anchor="middle" class="cover1" style="font-size:15px;fill:#fff">А</text><rect x="68" y="156" width="24" height="24" rx="3" fill="#E46F6F" stroke="#222" stroke-width="0.8"/><text x="80" y="173" text-anchor="middle" class="cover1" style="font-size:15px;fill:#fff">Б</text><rect x="96" y="156" width="24" height="24" rx="3" fill="#7EB3E3" stroke="#222" stroke-width="0.8"/><text x="108" y="173" text-anchor="middle" class="cover1" style="font-size:15px;fill:#fff">В</text>
+    <g transform="translate(123 115) scale(0.7)" stroke="#222" stroke-width="4" stroke-linejoin="round">
+    <path d="M18 22 L50 30 L82 22 L82 82 L50 90 L18 82 Z" fill="#3D8BFD"/>
+    <path d="M50 30 L50 90" fill="none"/>
+    <path d="M28 40 L44 44 M28 52 L44 56 M56 44 L72 40 M56 56 L72 52" fill="none"/></g>
+    <g transform="translate(137 177) scale(0.42)" stroke="#222" stroke-width="4" stroke-linejoin="round">
+    <polygon points="22,78 34,86 78,30 66,22" fill="#FFC93C"/>
+    <polygon points="22,78 34,86 28,92" fill="#FFF4E0"/>
+    <polygon points="28,92 24,96 32,90" fill="#4A4A4A"/>
+    <rect x="64" y="18" width="16" height="14" rx="2" transform="rotate(38 72 25)" fill="#F25C54"/></g>
+    <g transform="translate(27 183) scale(0.34)" stroke="#222" stroke-width="4" stroke-linejoin="round">
+    <path d="M50 30 Q78 34 80 58 Q78 88 50 90 Q22 88 20 58 Q22 34 50 30 Z" fill="#F25C54"/>
+    <path d="M50 30 Q54 16 64 14" fill="none"/>
+    <path d="M50 32 Q38 18 30 24 Q42 30 50 32 Z" fill="#3CC46B"/></g> <g transform="translate(92 186) scale(0.4)" stroke="#222" stroke-width="4" stroke-linejoin="round">
+    <path d="M28 34 Q28 16 50 16 Q72 16 72 34" fill="none" stroke="#FF8A3D" stroke-width="6"/>
+    <rect x="20" y="32" width="60" height="56" rx="10" fill="#FF8A3D"/>
+    <rect x="32" y="54" width="36" height="22" rx="4" fill="#FFF4E0"/>
+    <rect x="44" y="60" width="12" height="8" rx="2" fill="#F25C54"/>
+    <path d="M20 40 Q10 48 12 70" fill="none" stroke="#FF8A3D" stroke-width="5"/>
+    <path d="M80 40 Q90 48 88 70" fill="none" stroke="#FF8A3D" stroke-width="5"/></g>
+    <g transform="translate(45 95) scale(0.18)" stroke="#222" stroke-width="4" stroke-linejoin="round"><polygon points="50,8 61.17,38.63 93.75,39.79 68.07,59.87 77.04,91.21 50,73 22.96,91.21 31.93,59.87 6.25,39.79 38.83,38.63" fill="#F5C84C"/></g> <g transform="translate(109 89) scale(0.22)" stroke="#222" stroke-width="4" stroke-linejoin="round"><path d="M82 50 L95 50 M72.63 72.63 L81.82 81.82 M50 82 L50 95 M27.37 72.63 L18.18 81.82 M18 50 L5 50 M27.37 27.37 L18.18 18.18 M50 18 L50 5 M72.63 27.37 L81.82 18.18 " fill="none" stroke-linecap="round"/><circle cx="50" cy="50" r="24" fill="#FFC93C"/></g>
+    <line x1="30" y1="230" x2="180" y2="230" stroke="#9a9a9a" stroke-width="0.8"/>
+    <text x="105" y="250" text-anchor="middle" class="task">Этот набор принадлежит:</text>
+    <line x1="45" y1="268" x2="165" y2="268" stroke="#222" stroke-width="0.6"/>
+  
+    <text x="105" y="290" text-anchor="middle" class="foot">Подготовка к школе · 5–7 лет · 1</text>
+  </svg>
