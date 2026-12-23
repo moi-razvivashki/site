@@ -164,3 +164,49 @@ h3 { font-size: 20px; margin: 12px 0 6px; }
   .sticky-buy .btn { padding: 10px 22px; }
   body:has(.sticky-buy) .foot { padding-bottom: 80px; }
 }
+
+/* Главная: выбор возраста, компактные карточки на телефоне */
+.hero h1 { font-size: clamp(30px, 5vw, 46px); }
+.hero-note { color: var(--muted); font-size: 15px; margin: 14px 0 0; }
+.ages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.age { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s; }
+.age:hover { border-color: var(--accent); transform: translateY(-3px); }
+.age img { border-radius: 8px; border: 1px solid var(--line); aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 0; width: 100%; }
+.age b { display: block; font-size: 22px; margin: 10px 0 2px; }
+.age span { color: var(--muted); font-size: 15px; line-height: 1.4; display: block; }
+.price small { font-size: 14px; font-weight: 400; color: var(--muted); white-space: nowrap; }
+.cards.two { grid-template-columns: repeat(4, 1fr); }
+.cards.two .card { padding: 14px; }
+.foot-cols { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; }
+.card-img img { width: 100%; }
+[hidden] { display: none !important; }
+section[id], .cards[id] { scroll-margin-top: 80px; }
+
+@media (max-width: 1000px) and (min-width: 861px) { .cards.two { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) {
+  h2 { margin-top: 36px; }
+  .top .wrap { padding: 8px 0; gap: 4px 12px; }
+  .top nav { gap: 14px; flex-wrap: nowrap; }
+  .top nav a { font-size: 14px; white-space: nowrap; padding: 6px 0; }
+  .top nav .wide { display: none; }
+  .hero { padding: 20px 0 24px; }
+  .hero-grid { gap: 18px; }
+  .hero img { max-width: 300px; }
+  .hero .lead { font-size: 17px; margin: 0; }
+  .ages { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .age { padding: 10px; }
+  .age b { font-size: 19px; }
+  .age span { font-size: 14px; }
+  .cards, .cards.two { grid-template-columns: 1fr; gap: 12px; }
+  .card, .cards.two .card { display: grid; grid-template-columns: 104px 1fr; column-gap: 14px; align-content: start; padding: 14px; }
+  .card-img { grid-row: 1 / span 4; }
+  .card h3 { margin: 0 0 4px; font-size: 18px; }
+  .card .muted { margin: 0; font-size: 14px; }
+  .card ul { display: none; }
+  .card .price { margin: 6px 0 8px; font-size: 22px; }
+  .card-actions .btn { padding: 9px 16px; font-size: 15px; }
+  .foot-cols { grid-template-columns: repeat(2, 1fr); }
+  .product .buy-img { max-width: 200px; margin: 0 auto; }
+  .product .buy-grid { gap: 16px; }
+  .btn.big { padding: 13px 22px; font-size: 17px; }
+}

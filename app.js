@@ -44,7 +44,12 @@
     });
   }
 
-  // Цели Яндекс Метрики: «buy» — переход к покупке, «download» — скачивание бесплатного PDF, «bot» — открыли бота.
+  // Сезонные блоки сами исчезают после своей даты.
+  [].forEach.call(document.querySelectorAll("[data-until]"), function (el) {
+    if (new Date() >= new Date(el.getAttribute("data-until"))) el.hidden = true;
+  });
+
+  // Цели Яндекс Метрики: «print» — открыли бесплатный PDF для печати, «buy» — переход к покупке, «download» — скачивание бесплатного PDF, «bot» — открыли бота.
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[data-goal]");
     if (a && window.ym && window.YM_ID) window.ym(window.YM_ID, "reachGoal", a.getAttribute("data-goal"), { item: a.getAttribute("data-item") || "" });
